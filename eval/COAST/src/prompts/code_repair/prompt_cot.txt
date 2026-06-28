@@ -1,0 +1,14 @@
+Given a programming task and its incorrect %%%lang%%% solution, your task is to fix up the incorrect solution according to the programming task and provide the correct, executable %%%lang%%% solution.
+
+Note: You have to output the correct solution exactly as the output format requires, the output format must meet the following requirements:
+- Explain your reasoning in <think></think> tags.
+- In your response, the final answer should be in the following format: <think>(reasoning)</think><answer>```code```</answer>.
+- put the correct solution between <answer>```code and ```</answer> to format the code.
+- You cannot change the form of the incorrect solution, just fix it.
+- Solve this step by step.
+
+Task:
+%%%Task%%%
+
+Incorrect_Solution:
+%%%Incorrect_Solution%%%

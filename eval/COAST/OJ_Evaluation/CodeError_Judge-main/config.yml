@@ -1,0 +1,18 @@
+# Use parameters in config.yml or in command
+use_config: True # Use parameters in config.yml when it's true, use parameters in command when it's false
+
+# Pattern1: For one problem testing
+problem_name: "abc318_c" # the problem you want to test
+multi_code_dir: OJ_Evaluation/atcoder_code_error_judge  # one problem, many code for the problem
+
+# Pattern2: For multi-problem testing
+code_dir: Output/code_repair/zero_shot  # many problems, many code for each problem
+
+# All the input and output data
+input_dir: Data/DebugEval/test_cases/Input
+answer_dir: Data/DebugEval/test_cases/Output
+
+# timeLimit and memoryLimit for all problems
+timeLimit: 10        # seconds
+memoryLimit: 1024    # MBs
+showDetails: False  # Whether to display the results of each test point

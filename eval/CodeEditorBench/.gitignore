@@ -1,0 +1,7 @@
+not published/
+data/
+greedy_result/
+judge/data/
+judge/solution_folder/
+judge/backup/
+__pycache__/

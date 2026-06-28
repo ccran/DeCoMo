@@ -1,0 +1,202 @@
+Qwen2.5-7B-Instruct第一次
+#################### BUG Localization Task ####################
+cpp_len:195,java_len:205,python_len:178
+BUG Location: all:0.63 python:0.65 java:0.67 cpp:0.58
+#################### BUG Identification Task ####################
+all:0.12586206896551724
+python_syntax:0.1368421052631579
+python_reference:0.08947368421052632
+python_logic:0.16842105263157894
+python_multiple:0.09473684210526316
+python_all:0.12236842105263158
+cpp_syntax:0.055
+cpp_reference:0.06
+cpp_logic:0.35
+cpp_multiple:0.055
+cpp_all:0.13
+java_syntax:0.10526315789473684
+java_reference:0.06315789473684211
+java_logic:0.21052631578947367
+java_multiple:0.12105263157894737
+java_all:0.125
+BUG Identification: all:0.13 python:0.12 java:0.12 cpp:0.13
+#################### Code Recognition Task ####################
+all acc:0.7808333333333334 all len:(2400)
+all_seq acc:0.795 all_seq len:(2400)
+all_reverse acc:0.96625 all_reverse len:(2400)
+python_syntax:0.6174496644295302
+python_reference:0.6936936936936937
+python_logic:0.45112781954887216
+python_multiple:0.8525798525798526
+python_all:0.72
+cpp_syntax:0.743421052631579
+cpp_reference:0.7833333333333333
+cpp_logic:0.5357142857142857
+cpp_multiple:0.8966346153846154
+cpp_all:0.8
+java_syntax:0.6901408450704225
+java_reference:0.8222222222222222
+java_logic:0.5769230769230769
+java_multiple:0.9284009546539379
+java_all:0.8225
+Code Recognition: all:0.78 python:0.72 java:0.82 cpp:0.80
+#################### Code Repair Task ####################
+100%|█████████████████████████████████████████████████████████████████████████████████| 414/414 [28:34<00:00,  4.14s/it]
+Total Accepted: 183
+Total Accepted Rate: 0.44
+Python Accepted: 60 Rate: 0.43
+Java Accepted: 61 Rate: 0.44
+C++ Accepted: 62 Rate: 0.45
+Code Repair Task: all:0.44 python:0.43 java:0.44 cpp:0.45
+
+Qwen2.5-7B-Instruct第二次
+#################### BUG Localization Task ####################
+cpp_len:195,java_len:205,python_len:178
+BUG Location: all:0.63 python:0.65 java:0.66 cpp:0.57
+#################### BUG Identification Task ####################
+all:0.12974137931034482
+python_syntax:0.12105263157894737
+python_reference:0.08421052631578947
+python_logic:0.1736842105263158
+python_multiple:0.08421052631578947
+python_all:0.11578947368421053
+cpp_syntax:0.06
+cpp_reference:0.065
+cpp_logic:0.38
+cpp_multiple:0.05
+cpp_all:0.13875
+java_syntax:0.10526315789473684
+java_reference:0.05789473684210526
+java_logic:0.24736842105263157
+java_multiple:0.12631578947368421
+java_all:0.13421052631578947
+BUG Identification: all:0.13 python:0.12 java:0.13 cpp:0.14
+#################### Code Recognition Task ####################
+all acc:0.7770833333333333 all len:(2400)
+all_seq acc:0.7920833333333334 all_seq len:(2400)
+all_reverse acc:0.9670833333333333 all_reverse len:(2400)
+python_syntax:0.6174496644295302
+python_reference:0.7117117117117117
+python_logic:0.44360902255639095
+python_multiple:0.8427518427518428
+python_all:0.71625
+cpp_syntax:0.7236842105263158
+cpp_reference:0.8083333333333333
+cpp_logic:0.5178571428571429
+cpp_multiple:0.8966346153846154
+cpp_all:0.7975
+java_syntax:0.6830985915492958
+java_reference:0.8
+java_logic:0.5865384615384616
+java_multiple:0.9260143198090692
+java_all:0.8175
+Code Recognition: all:0.78 python:0.72 java:0.82 cpp:0.80
+#################### Code Repair Task ####################
+100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 414/414 [29:28<00:00,  4.27s/it]
+Total Accepted: 182
+Total Accepted Rate: 0.44
+Python Accepted: 59 Rate: 0.43
+Java Accepted: 62 Rate: 0.45
+C++ Accepted: 61 Rate: 0.44
+Code Repair Task: all:0.44 python:0.43 java:0.45 cpp:0.44
+
+
+Qwen2.5-7b-Instruct-Debug-zero-shot
+#################### BUG Localization Task ####################                                                                                                                                                                              
+cpp_len:195,java_len:205,python_len:178                                                                                                                                                                                                      
+BUG Location: all:0.55 python:0.61 java:0.58 cpp:0.48                                                                 
+#################### BUG Identification Task ####################                                                     
+all:0.022413793103448276                                                                                              
+python_syntax:0.031578947368421054                                                                                    
+python_reference:0.0                                                                                                  
+python_logic:0.0                                                                                                      
+python_multiple:0.031578947368421054                                                                                  
+python_all:0.015789473684210527                                                                                       
+cpp_syntax:0.015                                                                                                      
+cpp_reference:0.01                                                                                                    
+cpp_logic:0.015                                                                                                       
+cpp_multiple:0.025                                                                                                    
+cpp_all:0.01625                                                                                                       
+java_syntax:0.02631578947368421                                                                                       
+java_reference:0.015789473684210527                                                                                   
+java_logic:0.0                                                                                                        
+java_multiple:0.1                                                                                                     
+java_all:0.035526315789473684                                                                                         
+BUG Identification: all:0.02 python:0.02 java:0.04 cpp:0.02                                                           
+#################### Code Recognition Task ####################                                                       
+all acc:0.7120833333333333 all len:(2400)                                                                             
+all_seq acc:0.7229166666666667 all_seq len:(2400)                                                                     
+all_reverse acc:0.9825 all_reverse len:(2400)                                                                         
+python_syntax:0.7651006711409396                                                                                      
+python_reference:0.7207207207207207
+python_logic:0.2857142857142857
+python_multiple:0.7444717444717445                                                                                    
+python_all:0.66875                                                                                                    
+cpp_syntax:0.8092105263157895                                                                                         
+cpp_reference:0.625                                                                                                   
+cpp_logic:0.29464285714285715                                                                                         
+cpp_multiple:0.8149038461538461                                                                                       
+cpp_all:0.7125                                                                                                        
+java_syntax:0.8309859154929577                                                                                        
+java_reference:0.7185185185185186                                                                                     
+java_logic:0.34615384615384615                                                                                        
+java_multiple:0.8424821002386634                                                                                      
+java_all:0.755                                                                                                        
+Code Recognition: all:0.71 python:0.67 java:0.76 cpp:0.71                                                             
+#################### Code Repair Task ####################                                                            
+Total Accepted: 160                                                                                                   
+Total Accepted Rate: 0.39                                                                                             
+Python Accepted: 42 Rate: 0.30                                                                                        
+Java Accepted: 61 Rate: 0.44                                                                                          
+C++ Accepted: 57 Rate: 0.41                                                                                           
+Code Repair Task: all:0.39 python:0.30 java:0.44 cpp:0.41
+
+Qwen2.5-7b-Instruct-Debug-cot
+#################### BUG Localization Task ####################
+cpp_len:195,java_len:205,python_len:178
+BUG Location: all:0.60 python:0.63 java:0.60 cpp:0.55
+#################### BUG Identification Task ####################
+all:0.40043103448275863
+python_syntax:0.04736842105263158
+python_reference:0.010526315789473684
+python_logic:0.6789473684210526
+python_multiple:0.868421052631579
+python_all:0.40131578947368424
+cpp_syntax:0.01
+cpp_reference:0.01
+cpp_logic:0.685
+cpp_multiple:0.925
+cpp_all:0.4075
+java_syntax:0.02631578947368421
+java_reference:0.015789473684210527
+java_logic:0.7052631578947368
+java_multiple:0.8210526315789474
+java_all:0.39210526315789473
+BUG Identification: all:0.40 python:0.40 java:0.39 cpp:0.41
+#################### Code Recognition Task ####################
+all acc:0.8675 all len:(2400)
+all_seq acc:0.8954166666666666 all_seq len:(2400)
+all_reverse acc:0.9525 all_reverse len:(2400)
+python_syntax:0.785234899328859
+python_reference:0.8288288288288288
+python_logic:0.6090225563909775
+python_multiple:0.9238329238329238
+python_all:0.8325
+cpp_syntax:0.8618421052631579
+cpp_reference:0.9
+cpp_logic:0.6785714285714286
+cpp_multiple:0.9399038461538461
+cpp_all:0.8825
+java_syntax:0.8098591549295775
+java_reference:0.8962962962962963
+java_logic:0.75
+java_multiple:0.9451073985680191
+java_all:0.8875
+Code Recognition: all:0.87 python:0.83 java:0.89 cpp:0.88
+#################### Code Repair Task ####################
+Total Accepted: 170
+Total Accepted Rate: 0.41
+Python Accepted: 50 Rate: 0.36
+Java Accepted: 62 Rate: 0.45
+C++ Accepted: 58 Rate: 0.42
+Code Repair Task: all:0.41 python:0.36 java:0.45 cpp:0.42
